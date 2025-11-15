@@ -1,0 +1,7 @@
+(executable
+ (name main)
+ (modules main ast lexer parser env eval pretty repl))
+
+(executable
+ (name test)
+ (modules test ast lexer parser env eval pretty))
